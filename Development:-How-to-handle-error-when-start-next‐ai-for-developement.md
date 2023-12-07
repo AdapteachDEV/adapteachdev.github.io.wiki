@@ -10,7 +10,9 @@ i am already mention it on this [Commit](https://github.com/AdapteachDEV/next-ai
 
 That bug come from when we implement tsconfig-paths/register. it will working well on development, but when we just build it nodejs cannot read our paths like this
 
-`import router from '@routes/app'`. this code only work with typescript, so we need add (module-aliases)[https://www.npmjs.com/package/module-alias] to solve this. but it still not working well, i need to add that module aliases on tsconfig.json, and still error. until i found solution with perplexity here.... [my discussion with Ai](https://www.perplexity.ai/search/Problem-with-paths-M2gGv7_OQPOuPRHK5kPm7g?s=c)
+`import router from '@routes/app'`
+
+that code only work with typescript, so we need add [module-aliases](https://www.npmjs.com/package/module-alias) to solve this. but it still not working well, i need to add that module aliases on tsconfig.json, and still error. until i found solution with perplexity here.... [my discussion with Ai](https://www.perplexity.ai/search/Problem-with-paths-M2gGv7_OQPOuPRHK5kPm7g?s=c)
 
 ![image](https://github.com/AdapteachDEV/adapteachdev.github.io/assets/22311050/5fe64456-75c9-4b83-9702-a0d40c85a4f7).
 
