@@ -1,8 +1,9 @@
 ### **Hello folks, it's me zaka.**
 
 well this is my first wiki on this startup. I just wanna share my experience when develop this Repos [next-ai](https://github.com/AdapTeachDEV/next-ai). Hope you enjoy read this sh*t wiki 😏.
-
+#
 Lets begin....
+
 so when develop this project. i found some bug (of course) like when i implement Langchain Chunk method is called [RecursiveTextSplitter](https://js.langchain.com/docs/modules/data_connection/document_transformers/text_splitters/recursive_text_splitter) it make me stressed out.... and how i solve that bug ? i just refactor our [next-ai](https://github.com/AdapTeachDEV/next-ai) into typescript. Because before implement langchain, i just build a simple express with javascript.
 Nah, after that that bug solved.... but wait, is not eazzzy like that, so many errors comes like meteor through the sky after that... 🌠🌠🌠... But don't worry i will show you how to handle that.
 i am already mention it on this [Commit](https://github.com/AdapteachDEV/next-ai/commit/de2675c106d53ac475c4d548f1205836fe7e3c53). The problem from that bug is, we need to run build first then start the development. that's weird right ??? because sometimes we just need clone the project, install some depedencies and start run dev to show any changes from our development activity.
